@@ -1,0 +1,21 @@
+.canvas {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: white;
+}
+
+.canvasEmpty {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #94a3b8;
+  pointer-events: none;
+}
+
+.canvasEmpty p:first-child {
+  font-size: 48px;
+  margin-bottom: 8px;
+}

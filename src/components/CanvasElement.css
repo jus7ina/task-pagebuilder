@@ -1,0 +1,36 @@
+.elementWrapper {
+  position: absolute;
+  cursor: grab;
+  user-select: none;
+  padding: 8px;
+  border-radius: 8px;
+  outline: 2px solid transparent;
+  transition: outline 0.12s;
+}
+
+.elementWrapperSelected {
+  outline: 2px solid #2563eb;
+  background: rgba(37, 99, 235, 0.03);
+}
+
+.deleteBtn {
+  position: absolute;
+  top: -11px;
+  right: -11px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ef4444;
+  color: white;
+  border: 2px solid white;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+}
+
+.deleteBtn:hover {
+  background: #dc2626;
+}
